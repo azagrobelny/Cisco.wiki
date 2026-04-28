@@ -16,6 +16,7 @@ Gdy podłączasz urządzenie (np. zaawansowaną kamerę obrotową PTZ) do przeł
 ### PoE Classes
 In addition to PoE types, there are a few PoE classes. Classes dictate the PoE type they need and how much power could be required. 
 Below is a chart of the PoE classes.
+
 <img width="477" height="503" alt="obraz" src="https://github.com/user-attachments/assets/086ee677-8cd5-499c-b44b-32f1f6cc78d3" />
 
 
