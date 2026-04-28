@@ -20,4 +20,8 @@ Below is a chart of the PoE classes.
 <img width="477" height="503" alt="obraz" src="https://github.com/user-attachments/assets/086ee677-8cd5-499c-b44b-32f1f6cc78d3" />
 
 
+### Rola urządzenia w sieci.
+
+PSE to "dawca" energii (np. switch, injektor).
+PD (Powered Device) to "biorca" energii (np. kamera, punkt dostępowy).
 
