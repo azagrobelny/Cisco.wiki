@@ -1,4 +1,4 @@
-### 1.Definiowanie Bufora
+### 1. Definiowanie Bufora
 > monitor capture mycap buffer size <1-100>  - max do 100MB
 
 > monitor capture mycap buffer circular - opcja do nadpisywania przy zapełnieniu bufora
