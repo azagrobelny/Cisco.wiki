@@ -30,3 +30,7 @@
 > monitor capture mycap export location flash:capture.pcap
 
 
+### 6. Export do servera 
+> copy flash:capture.pcap scp://login@adres_ip/
+
+
