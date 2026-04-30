@@ -6,7 +6,7 @@
 ### 2. Definiowanie Punktu Przechwytywania
 > monitor capture mycap interface GigabitEthernet0/1 both
 
-### 3. (Opcjonalnie) Filtrowanie ruchu
+### 3. Filtrowanie ruchu
 > ip access-list extended MY_FILTER
 
 > permit tcp host 192.168.1.10 any eq 80
