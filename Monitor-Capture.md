@@ -27,6 +27,6 @@
 
 > show monitor capture mycap buffer dump
 
-> monitor capture mycap export flash:capture.pcap
+> monitor capture mycap export location flash:capture.pcap
 
 
