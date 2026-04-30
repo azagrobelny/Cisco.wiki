@@ -19,6 +19,14 @@ monitor capture mycap match any
 
 ### 4. Start/Stop pcap
 
-Start: monitor capture mycap start
+monitor capture mycap start
 
-Stop: monitor capture mycap stop
+monitor capture mycap stop
+
+### 5. Podgląd i export 
+
+show monitor capture mycap buffer dump
+
+monitor capture mycap export flash:capture.pcap
+
+
